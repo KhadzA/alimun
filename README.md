@@ -41,8 +41,11 @@ const khadza = {
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=khadza&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=8b949e" />
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=khadza&theme=github-dark-blue&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" />
+<!-- Stats card — using github-readme-stats-fast (alt instance) -->
+<img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=khadza&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=8b949e" />
+
+<!-- Streak card — using github-readme-streak-stats-eight (alt instance) -->
+<img height="160" src="https://github-readme-streak-stats-eight.vercel.app/?user=khadza&theme=github-dark-blue&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" />
 
 </div>
 
